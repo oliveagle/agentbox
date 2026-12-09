@@ -894,3 +894,7 @@ claude_code=2.1.337
 ## 2026-12-08
 opencode=2.4.6
 claude_code=2.1.339
+
+## 2026-12-09
+opencode=2.5.0
+claude_code=2.1.340
